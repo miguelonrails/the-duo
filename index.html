@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JARVIS HQ — Personal Command Center & Dashboard</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Canvas Confetti Library CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <!-- Custom Design Tokens & Styles -->
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="bg-[#05070a] text-gray-100 antialiased overflow-x-hidden">
+  
+  <!-- Interactive Ambient Cursor Glow -->
+  <div id="cursor-glow"></div>
+  
+  <!-- CRT Scanlines HUD Effect -->
+  <div class="scanlines"></div>
+  
+  <!-- Application Root Mounting Point -->
+  <div id="app-root"></div>
+
+  <!-- Application Logic -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
